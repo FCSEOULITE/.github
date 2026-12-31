@@ -29,8 +29,8 @@
 
 <br/>
 
-### Tech Stack :eyes:
-<img width="800" alt="기술 스텍" src="https://github.com/FCSEOULITE/.github/assets/85922192/8a81da48-8ac8-40c8-83a4-e682aa524580">
+<!-- ### Tech Stack :eyes:
+<img width="800" alt="기술 스텍" src="https://github.com/FCSEOULITE/.github/assets/85922192/8a81da48-8ac8-40c8-83a4-e682aa524580"> -->
 
 
 ### 프로젝트 기간 📆 
